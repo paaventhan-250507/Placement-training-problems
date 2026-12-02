@@ -1,0 +1,14 @@
+s = int(input())
+l = int(input())
+b = int(input())
+r = int(input())
+base = int(input())
+height = int(input())
+square = s * s
+rectangle = l * b
+circle = 3.14 * r * r
+triangle = 0.5 * base * height
+print("Area of Square=" (square))
+print("Area of Rectangle=" (rectangle))
+print("Area of Circle=%.2f" % circle)
+print("Area of Triangle=" (int(triangle)))
