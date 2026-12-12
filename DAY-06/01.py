@@ -1,0 +1,8 @@
+a=("Welcome to Python")
+b=("Python Programming")
+c=("Python is easy to learn.")
+d=("It is a beginner-friendly language.")
+print(a)
+print(b)
+print(c)
+print(d)

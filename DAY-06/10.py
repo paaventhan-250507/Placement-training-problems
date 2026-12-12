@@ -1,0 +1,5 @@
+s = input()
+ch1 = input()
+ch2 = input()
+result = s.replace(ch1, ch2)
+print(result)
